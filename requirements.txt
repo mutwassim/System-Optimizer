@@ -1,0 +1,4 @@
+PyQt6
+wmi
+psutil
+pywin32

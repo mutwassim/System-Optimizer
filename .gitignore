@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# IntelliJ / VS Code
+.idea/
+.vscode/
+
+# System
+Thumbs.db
+Desktop.ini
+
+# Project specific
+*.log
